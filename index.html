@@ -36,7 +36,8 @@ body { margin:0; background:var(--bg); color:var(--text); font-family:"Segoe UI"
 .strip a { color:var(--gold-bright); font-weight:700; text-decoration:none; }
 header.top { padding:34px 0 6px; }
 .kicker { color:var(--gold-bright); font-size:13px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
-.free { display:block; font-size:clamp(84px,17vw,150px); line-height:.9; font-weight:800; letter-spacing:-2px; color:var(--gold-bright); margin:6px 0 0; }
+.free-row { display:flex; justify-content:center; gap:.06em; margin:10px 0 2px; white-space:nowrap; }
+.free-row span { font-size:clamp(34px,10.5vw,120px); line-height:.86; font-weight:900; letter-spacing:-.055em; color:var(--gold-bright); text-transform:uppercase; }
 h1 { font-size:clamp(30px,5vw,46px); line-height:1.14; margin:8px 0 16px; }
 h2 { font-size:1.5rem; margin:46px 0 6px; }
 h3 { font-size:1.1rem; color:var(--gold-bright); margin:26px 0 10px; letter-spacing:.02em; }
@@ -65,6 +66,7 @@ li.idea:last-child { border-bottom:none; }
 .band { color:var(--gold-bright); white-space:nowrap; font-size:.9rem; }
 footer { margin-top:48px; padding-top:22px; border-top:1px solid var(--border); color:var(--muted); font-size:.92rem; }
 footer a { color:var(--gold-bright); text-decoration:none; }
+@media (max-width:480px) { .wrap { padding:0 14px 56px; } }
 @media (min-width:760px) { .grid.two { grid-template-columns:1fr 1fr; } }
 </style>
 </head>
@@ -73,7 +75,7 @@ footer a { color:var(--gold-bright); text-decoration:none; }
 <div class="wrap">
   <header class="top">
     <div class="kicker">ZOPAIR Digital Lab</div>
-    <span class="free">FREE</span>
+    <div class="free-row"><span>FREE</span><span>FREE</span><span>FREE</span></div>
     <h1>80 business ideas you can sell</h1>
     <p class="lede">No email, no sign-up, no payment, nothing to install. Take any idea on this page and run it in your own market. Every one is one line: who it is for, what you sell, what it usually earns.</p>
     <p class="lede">I build the products. You sell them your way, under your own name, at your own price.</p>
@@ -195,274 +197,358 @@ footer a { color:var(--gold-bright); text-decoration:none; }
       </a>
   </div>
 
-  <h2>The 80 ideas</h2>
-  <p class="lede">One line each. The price band, where shown, is what the work usually sells for, not a promise.</p>
+  <h2>Start here: for content creators</h2>
+  <p class="lede">For the people who make the videos, run the channels, write, edit and design. Every one of these is a service you can sell this month to a creator who is already publishing.</p>
+  <section class="group">
+    <ul class="ideas">
+      <li class="idea">
+        <span class="num">01</span>
+        <div class="idea-body"><strong>Content repurposing</strong> Turning one long video or article into 20-30 shorts a month for coaches, doctors and podcasters. <span class="band">$40-100 a month</span></div>
+      </li>
+      <li class="idea">
+        <span class="num">02</span>
+        <div class="idea-body"><strong>Media kit and thumbnails</strong> A sponsor deck plus four thumbnails for small creators chasing paid placements. <span class="band">$30-80</span></div>
+      </li>
+      <li class="idea">
+        <span class="num">03</span>
+        <div class="idea-body"><strong>UGC ad scripts</strong> Ten short-video scripts and thirty hooks for stores already spending on Reels. <span class="band">$25-80</span></div>
+      </li>
+      <li class="idea">
+        <span class="num">04</span>
+        <div class="idea-body"><strong>Course launch email sequence</strong> Five emails from announcement to last call, written for one course or workshop.</div>
+      </li>
+      <li class="idea">
+        <span class="num">05</span>
+        <div class="idea-body"><strong>Channel audit in 48 hours</strong> A ten-point review of a creator's last twenty videos: titles, thumbnails, the first three seconds, where viewers leave, and five fixes ranked by effort. $40-90 a report</div>
+      </li>
+      <li class="idea">
+        <span class="num">06</span>
+        <div class="idea-body"><strong>Hook bank for one niche</strong> Sixty opening lines written in one creator's voice, sorted by type: question, contradiction, demo, story. $25-60 a bank</div>
+      </li>
+      <li class="idea">
+        <span class="num">07</span>
+        <div class="idea-body"><strong>Podcast or interview to article</strong> Each episode turned into a 900-word article, five pull quotes and a newsletter paragraph, ready to publish. $30-70 an episode</div>
+      </li>
+      <li class="idea">
+        <span class="num">08</span>
+        <div class="idea-body"><strong>Editing preset and template pack</strong> A consistent look for one channel: captions, lower thirds, an intro sting and export settings, delivered as files the creator owns. $40-100 a pack</div>
+      </li>
+      <li class="idea">
+        <span class="num">09</span>
+        <div class="idea-body"><strong>Descriptions and chapters for 20 videos</strong> Descriptions, chapter markers, tags and a pinned comment for videos already published, written to be read and to be found. $30-70</div>
+      </li>
+      <li class="idea">
+        <span class="num">10</span>
+        <div class="idea-body"><strong>Sponsor outreach kit</strong> A one-page rate card, three outreach emails, a two-step follow-up and a tracking sheet that shows who replied. $50-120</div>
+      </li>
+      <li class="idea">
+        <span class="num">11</span>
+        <div class="idea-body"><strong>Community moderation playbook</strong> Rules, a warning ladder, pinned posts and twenty reply templates for a creator running a Telegram or Discord group. $40-90</div>
+      </li>
+      <li class="idea">
+        <span class="num">12</span>
+        <div class="idea-body"><strong>Eight-week content calendar</strong> Format, working title, hook, asset list and publish day for eight weeks, built around the videos that already worked. $40-80</div>
+      </li>
+      <li class="idea">
+        <span class="num">13</span>
+        <div class="idea-body"><strong>Title and thumbnail test pairs</strong> Three title-and-thumbnail pairs for each of the next ten videos, with the reason each one is expected to win. $35-80</div>
+      </li>
+      <li class="idea">
+        <span class="num">14</span>
+        <div class="idea-body"><strong>Creator admin pack</strong> An invoice template, a sponsor contract checklist, a usage-rights note and an income tracker for someone earning from three platforms. $30-70</div>
+      </li>
+    </ul>
+  </section>
+  <h2>Then 66 more ideas, trade by trade</h2>
   <section class="group">
       <h3>Pack 1 - Fast services</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">01</span>
+      <li class="idea">
+        <span class="num">15</span>
         <div class="idea-body"><strong>Business page and QR menu in two hours</strong> A one-page site plus a printed QR menu for a restaurant, clinic or salon with no website. <span class="band">$25-100 a page</span></div>
-      </li><li class="idea">
-        <span class="num">02</span>
+      </li>
+      <li class="idea">
+        <span class="num">16</span>
         <div class="idea-body"><strong>Lost-sales audit report</strong> A short PDF showing three visible mistakes that are costing a store orders. It opens the door to a repair contract. <span class="band">$15-40, then a contract</span></div>
-      </li><li class="idea">
-        <span class="num">03</span>
+      </li>
+      <li class="idea">
+        <span class="num">17</span>
         <div class="idea-body"><strong>Job-application kit</strong> An ATS-safe CV, a LinkedIn rewrite and a cover letter for job seekers and new graduates. <span class="band">$15-60</span></div>
-      </li><li class="idea">
-        <span class="num">04</span>
+      </li>
+      <li class="idea">
+        <span class="num">18</span>
         <div class="idea-body"><strong>Freelancer deal-closing kit</strong> A three-tier quote, a scope and revision table, and a deposit invoice, so the scope stays bounded. <span class="band">$20-50</span></div>
-      </li><li class="idea">
-        <span class="num">05</span>
+      </li>
+      <li class="idea">
+        <span class="num">19</span>
         <div class="idea-body"><strong>SEO product descriptions</strong> Rewriting weak listings for Shopify, Salla, Zid and Etsy sellers, one category at a time. <span class="band">$25-75 per 10-15 products</span></div>
-      </li><li class="idea">
-        <span class="num">06</span>
+      </li>
+      <li class="idea">
+        <span class="num">20</span>
         <div class="idea-body"><strong>WhatsApp catalog and ordering system</strong> An organised catalog, quick replies and a pre-filled order link for stores drowning in DMs. <span class="band">$20-70</span></div>
-      </li><li class="idea">
-        <span class="num">07</span>
-        <div class="idea-body"><strong>Content repurposing</strong> Turning one long video or article into 20-30 shorts a month for coaches, doctors and podcasters. <span class="band">$40-100 a month</span></div>
-      </li><li class="idea">
-        <span class="num">08</span>
+      </li>
+      <li class="idea">
+        <span class="num">21</span>
         <div class="idea-body"><strong>Portfolio in 48 hours</strong> A one-page portfolio on a free host for graduates, designers and junior developers. <span class="band">$25-90</span></div>
-      </li><li class="idea">
-        <span class="num">09</span>
-        <div class="idea-body"><strong>Media kit and thumbnails</strong> A sponsor deck plus four thumbnails for small creators chasing paid placements. <span class="band">$30-80</span></div>
-      </li><li class="idea">
-        <span class="num">10</span>
+      </li>
+      <li class="idea">
+        <span class="num">22</span>
         <div class="idea-body"><strong>Mini-CRM follow-up</strong> Sorting old enquiries into a follow-up list that shows who needs a call today. <span class="band">$30-60 setup, then monthly</span></div>
       </li>
       </ul>
-    </section><section class="group">
+    </section>
+  <section class="group">
       <h3>Pack 2 - Digital assets</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">11</span>
+      <li class="idea">
+        <span class="num">23</span>
         <div class="idea-body"><strong>Resale-licence template store</strong> Selling PLR or white-label organisers and tools under your own brand. <span class="band">$15-49 a bundle</span></div>
-      </li><li class="idea">
-        <span class="num">12</span>
+      </li>
+      <li class="idea">
+        <span class="num">24</span>
         <div class="idea-body"><strong>KDP and printables</strong> Activity books and printable planners sold with no paper and no stock. <span class="band">$3-12 each</span></div>
-      </li><li class="idea">
-        <span class="num">13</span>
+      </li>
+      <li class="idea">
+        <span class="num">25</span>
         <div class="idea-body"><strong>COD profit leak finder</strong> A calculator that shows the real profit per delivered order once returns and ads are counted. <span class="band">$9-29</span></div>
-      </li><li class="idea">
-        <span class="num">14</span>
+      </li>
+      <li class="idea">
+        <span class="num">26</span>
         <div class="idea-body"><strong>Product photo upgrade</strong> Turning phone shots into clean commercial images for home businesses and small restaurants. <span class="band">$15-50 per 10 products</span></div>
-      </li><li class="idea">
-        <span class="num">15</span>
+      </li>
+      <li class="idea">
+        <span class="num">27</span>
         <div class="idea-body"><strong>Print on demand</strong> Typographic designs aimed at one profession or hobby, sold on shirts, mugs and stickers. <span class="band">$3-10 margin an item</span></div>
-      </li><li class="idea">
-        <span class="num">16</span>
+      </li>
+      <li class="idea">
+        <span class="num">28</span>
         <div class="idea-body"><strong>Faceless content channel</strong> Short clips that feed an affiliate link or a small digital product, with no face on camera. <span class="band">$9-20 a sale</span></div>
-      </li><li class="idea">
-        <span class="num">17</span>
+      </li>
+      <li class="idea">
+        <span class="num">29</span>
         <div class="idea-body"><strong>Mini workshop or booklet</strong> One skill, one measurable result, sold as a PDF with worksheets or a two-session workshop. <span class="band">$7-29</span></div>
-      </li><li class="idea">
-        <span class="num">18</span>
+      </li>
+      <li class="idea">
+        <span class="num">30</span>
         <div class="idea-body"><strong>Smart flipping</strong> Buying used gear below market, cleaning it, photographing it and reselling with a written condition note. <span class="band">25-35% margin</span></div>
-      </li><li class="idea">
-        <span class="num">19</span>
+      </li>
+      <li class="idea">
+        <span class="num">31</span>
         <div class="idea-body"><strong>Pre-order food batches</strong> Cooking only to confirmed orders, priced at two to two and a half times direct cost. <span class="band">2-2.5x cost</span></div>
-      </li><li class="idea">
-        <span class="num">20</span>
+      </li>
+      <li class="idea">
+        <span class="num">32</span>
         <div class="idea-body"><strong>Tool and equipment rental</strong> Renting idle gear to neighbours with a deposit, a handover form and a condition video. <span class="band">5-12% of new price a day</span></div>
       </li>
       </ul>
-    </section><section class="group">
+    </section>
+  <section class="group">
       <h3>Pack 3 - AI and automation</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">21</span>
+      <li class="idea">
+        <span class="num">33</span>
         <div class="idea-body"><strong>Prompt packs</strong> Thirty to fifty tested prompts for one profession, each with a real sample of the output. <span class="band">$9-29 a pack</span></div>
-      </li><li class="idea">
-        <span class="num">22</span>
+      </li>
+      <li class="idea">
+        <span class="num">34</span>
         <div class="idea-body"><strong>Light automation templates</strong> Three flows that stop people copying data by hand between forms and sheets. <span class="band">$15-45, plus $50-150 to install</span></div>
-      </li><li class="idea">
-        <span class="num">23</span>
+      </li>
+      <li class="idea">
+        <span class="num">35</span>
         <div class="idea-body"><strong>Reply bank and welcome setup</strong> Twenty-five replies to the objections that kill sales in DMs, wired to the official FAQ buttons. <span class="band">$25-70</span></div>
-      </li><li class="idea">
-        <span class="num">24</span>
+      </li>
+      <li class="idea">
+        <span class="num">36</span>
         <div class="idea-body"><strong>Meeting minutes to action items</strong> A recording or notes in, a table of decisions, owners and dates out. <span class="band">$10-25 a set</span></div>
-      </li><li class="idea">
-        <span class="num">25</span>
+      </li>
+      <li class="idea">
+        <span class="num">37</span>
         <div class="idea-body"><strong>Competitor gap report in 60 minutes</strong> Prices, offers and the complaint that keeps repeating in the nearest competitor reviews. <span class="band">$35-100</span></div>
-      </li><li class="idea">
-        <span class="num">26</span>
-        <div class="idea-body"><strong>UGC ad scripts</strong> Ten short-video scripts and thirty hooks for stores already spending on Reels. <span class="band">$25-80</span></div>
-      </li><li class="idea">
-        <span class="num">27</span>
+      </li>
+      <li class="idea">
+        <span class="num">38</span>
         <div class="idea-body"><strong>Commercial localisation</strong> Rewriting a store page so it sells in the target language instead of reading like a translation. <span class="band">$25-90</span></div>
-      </li><li class="idea">
-        <span class="num">28</span>
+      </li>
+      <li class="idea">
+        <span class="num">39</span>
         <div class="idea-body"><strong>Google Maps review management</strong> Reply templates plus a QR review card that asks happy customers for an honest review. <span class="band">$15-40, or $40-100 a month</span></div>
-      </li><li class="idea">
-        <span class="num">29</span>
+      </li>
+      <li class="idea">
+        <span class="num">40</span>
         <div class="idea-body"><strong>Company profile</strong> An 8-12 page PDF that presents a supplier or contractor for tenders and larger clients. <span class="band">$40-120</span></div>
-      </li><li class="idea">
-        <span class="num">30</span>
+      </li>
+      <li class="idea">
+        <span class="num">41</span>
         <div class="idea-body"><strong>AI workshop for small business owners</strong> Two hours, three daily tasks, free tools only, applied live on one attendee's real work. <span class="band">$10-30 a seat</span></div>
       </li>
       </ul>
-    </section><section class="group">
+    </section>
+  <section class="group">
       <h3>Pack 4 - Education and career</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">31</span>
+      <li class="idea">
+        <span class="num">42</span>
         <div class="idea-body"><strong>Group tutoring kit</strong> A schedule, an attendance log and monthly subscriptions for online tutors running small groups. <span class="band">$10-30</span></div>
-      </li><li class="idea">
-        <span class="num">32</span>
+      </li>
+      <li class="idea">
+        <span class="num">43</span>
         <div class="idea-body"><strong>Certification revision cards</strong> One hundred practice questions with an explanation of why each answer is right. <span class="band">$9-29</span></div>
-      </li><li class="idea">
-        <span class="num">33</span>
+      </li>
+      <li class="idea">
+        <span class="num">44</span>
         <div class="idea-body"><strong>One sellable skill in 30 days</strong> A daily roadmap: ten days learning, ten days building three samples, ten days selling. <span class="band">$7-19</span></div>
-      </li><li class="idea">
-        <span class="num">34</span>
+      </li>
+      <li class="idea">
+        <span class="num">45</span>
         <div class="idea-body"><strong>Training kit templates</strong> Slides, participant booklet, exercises and certificate, ready for a trainer to fill with content. <span class="band">$19-55</span></div>
-      </li><li class="idea">
-        <span class="num">35</span>
+      </li>
+      <li class="idea">
+        <span class="num">46</span>
         <div class="idea-body"><strong>Interview simulator</strong> Sixty questions with answer structures, plus five scripts for the salary question. <span class="band">$9-25</span></div>
-      </li><li class="idea">
-        <span class="num">36</span>
+      </li>
+      <li class="idea">
+        <span class="num">47</span>
         <div class="idea-body"><strong>Professional English kit</strong> One hundred and twenty phrases for proposals, calls, objections and chasing a late payment. <span class="band">$9-24</span></div>
-      </li><li class="idea">
-        <span class="num">37</span>
+      </li>
+      <li class="idea">
+        <span class="num">48</span>
         <div class="idea-body"><strong>Presentation formatting</strong> Turning crowded drafts into clean, formal slides for doctors, lecturers and researchers. Formatting only. <span class="band">$2-5 a slide</span></div>
-      </li><li class="idea">
-        <span class="num">38</span>
+      </li>
+      <li class="idea">
+        <span class="num">49</span>
         <div class="idea-body"><strong>Coach template pack</strong> Weekly training plans and measurement logs for coaches running clients over WhatsApp. <span class="band">$15-40</span></div>
-      </li><li class="idea">
-        <span class="num">39</span>
+      </li>
+      <li class="idea">
+        <span class="num">50</span>
         <div class="idea-body"><strong>Specialist newsletter</strong> One weekly digest in a narrow niche, free to build and then paid or sponsored. <span class="band">$3-10 a month</span></div>
-      </li><li class="idea">
-        <span class="num">40</span>
+      </li>
+      <li class="idea">
+        <span class="num">51</span>
         <div class="idea-body"><strong>Remote work qualification guide</strong> The real remote tracks, how to spot a fake ad, and how to pass the screening tests. <span class="band">$5-15</span></div>
       </li>
       </ul>
-    </section><section class="group">
+    </section>
+  <section class="group">
       <h3>Pack 5 - Local operations</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">41</span>
+      <li class="idea">
+        <span class="num">52</span>
         <div class="idea-body"><strong>Shift close and stock count</strong> A one-page daily close sheet that exposes the small leak before it becomes a large one. <span class="band">$10-29</span></div>
-      </li><li class="idea">
-        <span class="num">42</span>
+      </li>
+      <li class="idea">
+        <span class="num">53</span>
         <div class="idea-body"><strong>Food cost and menu pricing</strong> Costing every dish by the gram, including waste, packaging and the sauces nobody counts. <span class="band">$19-49</span></div>
-      </li><li class="idea">
-        <span class="num">43</span>
+      </li>
+      <li class="idea">
+        <span class="num">54</span>
         <div class="idea-body"><strong>Offline broker register</strong> Owners, units, viewings and commissions in one file that works with no internet. <span class="band">$15-39</span></div>
-      </li><li class="idea">
-        <span class="num">44</span>
+      </li>
+      <li class="idea">
+        <span class="num">55</span>
         <div class="idea-body"><strong>Furnished unit operations</strong> Setup lists, photo handover checks and seasonal pricing for short-term rentals. <span class="band">$15-35</span></div>
-      </li><li class="idea">
-        <span class="num">45</span>
+      </li>
+      <li class="idea">
+        <span class="num">56</span>
         <div class="idea-body"><strong>Trades quote kit</strong> A formal quote, on the phone, instead of a text price that invites haggling. <span class="band">$9-25</span></div>
-      </li><li class="idea">
-        <span class="num">46</span>
+      </li>
+      <li class="idea">
+        <span class="num">57</span>
         <div class="idea-body"><strong>Instalment tracker</strong> Due dates, balances and three polite reminder scripts that keep the customer. <span class="band">$10-29</span></div>
-      </li><li class="idea">
-        <span class="num">47</span>
+      </li>
+      <li class="idea">
+        <span class="num">58</span>
         <div class="idea-body"><strong>Renovation cost estimator</strong> Cost by item and square metre, with a 10-15% contingency line built in. <span class="band">$15-39</span></div>
-      </li><li class="idea">
-        <span class="num">48</span>
+      </li>
+      <li class="idea">
+        <span class="num">59</span>
         <div class="idea-body"><strong>Subscription cleaning or maintenance</strong> Monthly packages for offices and clinics instead of waiting for emergency calls. <span class="band">$15-35 kit</span></div>
-      </li><li class="idea">
-        <span class="num">49</span>
+      </li>
+      <li class="idea">
+        <span class="num">60</span>
         <div class="idea-body"><strong>Microgreens guide</strong> A ten to fourteen day crop in a small space, costed per tray, sold to restaurants. <span class="band">$9-25</span></div>
-      </li><li class="idea">
-        <span class="num">50</span>
+      </li>
+      <li class="idea">
+        <span class="num">61</span>
         <div class="idea-body"><strong>Partnership and stocklot screening</strong> Thirty questions and a break-even check before you buy a lot or sign with a partner. <span class="band">$12-30</span></div>
       </li>
       </ul>
-    </section><section class="group">
-      <h3>Thirty more ideas</h3>
+    </section>
+  <section class="group">
+      <h3>Nineteen more ideas</h3>
       <ul class="ideas">
-        <li class="idea">
-        <span class="num">51</span>
-        <div class="idea-body"><strong>Menu translation for restaurants</strong> Rewriting a menu and its price list so tourists and delivery apps read it easily.</div>
-      </li><li class="idea">
-        <span class="num">52</span>
-        <div class="idea-body"><strong>Google Business profile cleanup</strong> Fixing hours, categories, photos and the reply pattern for a shop that looks abandoned online.</div>
-      </li><li class="idea">
-        <span class="num">53</span>
-        <div class="idea-body"><strong>Weekly offers broadcast</strong> A WhatsApp broadcast list and three ready message templates for a bakery or butcher.</div>
-      </li><li class="idea">
-        <span class="num">54</span>
-        <div class="idea-body"><strong>Booking page for a clinic or barber</strong> One link that shows open slots and takes a booking request, with no monthly software.</div>
-      </li><li class="idea">
-        <span class="num">55</span>
-        <div class="idea-body"><strong>Invoice cleanup</strong> Turning a shoebox of paper invoices into a numbered, searchable record for a small supplier.</div>
-      </li><li class="idea">
-        <span class="num">56</span>
-        <div class="idea-body"><strong>Supplier price comparison sheet</strong> One sheet that shows which supplier is cheapest per item after delivery and discounts.</div>
-      </li><li class="idea">
-        <span class="num">57</span>
-        <div class="idea-body"><strong>Reorder sheet that flags low stock</strong> A stock sheet that shows what will run out this week instead of after it has.</div>
-      </li><li class="idea">
-        <span class="num">58</span>
-        <div class="idea-body"><strong>Delivery route sheet</strong> Grouping daily deliveries by area so the courier stops crossing the city twice.</div>
-      </li><li class="idea">
-        <span class="num">59</span>
-        <div class="idea-body"><strong>Complaint log with follow-up dates</strong> Every complaint, who owns it and the date it was closed, so nothing gets forgotten.</div>
-      </li><li class="idea">
-        <span class="num">60</span>
-        <div class="idea-body"><strong>Staff shift roster</strong> A weekly roster for a cafe or clinic that covers holidays and swaps without group chat chaos.</div>
-      </li><li class="idea">
-        <span class="num">61</span>
-        <div class="idea-body"><strong>Price list redesign</strong> A clean printable price list for a print shop, workshop or laundry.</div>
-      </li><li class="idea">
+      <li class="idea">
         <span class="num">62</span>
-        <div class="idea-body"><strong>Photo catalogue for a workshop</strong> Clean product photos and a one-page catalogue a workshop can send on WhatsApp.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Google Business profile cleanup</strong> Fixing hours, categories, photos and the reply pattern for a shop that looks abandoned online.</div>
+      </li>
+      <li class="idea">
         <span class="num">63</span>
-        <div class="idea-body"><strong>Single-product launch page</strong> One page for one product, with the offer, the proof and a single order button.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Weekly offers broadcast</strong> A WhatsApp broadcast list and three ready message templates for a bakery or butcher.</div>
+      </li>
+      <li class="idea">
         <span class="num">64</span>
-        <div class="idea-body"><strong>Course launch email sequence</strong> Five emails from announcement to last call, written for one course or workshop.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Booking page for a clinic or barber</strong> One link that shows open slots and takes a booking request, with no monthly software.</div>
+      </li>
+      <li class="idea">
         <span class="num">65</span>
-        <div class="idea-body"><strong>Customer survey and short report</strong> Ten questions to a shop's customers, summarised into five decisions.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Supplier price comparison sheet</strong> One sheet that shows which supplier is cheapest per item after delivery and discounts.</div>
+      </li>
+      <li class="idea">
         <span class="num">66</span>
-        <div class="idea-body"><strong>Job ad and screening questions</strong> A short ad plus five questions that filter out the applicants who cannot do the job.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Reorder sheet that flags low stock</strong> A stock sheet that shows what will run out this week instead of after it has.</div>
+      </li>
+      <li class="idea">
         <span class="num">67</span>
-        <div class="idea-body"><strong>Onboarding checklist for a new hire</strong> What to hand over on day one, so a small clinic or office stops improvising.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Delivery route sheet</strong> Grouping daily deliveries by area so the courier stops crossing the city twice.</div>
+      </li>
+      <li class="idea">
         <span class="num">68</span>
-        <div class="idea-body"><strong>Expense tracker for a home business</strong> Categories, receipts and a monthly total that matches what actually left the account.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Complaint log with follow-up dates</strong> Every complaint, who owns it and the date it was closed, so nothing gets forgotten.</div>
+      </li>
+      <li class="idea">
         <span class="num">69</span>
-        <div class="idea-body"><strong>Cash flow forecast for a seasonal business</strong> Twelve months of expected money in and out, so the quiet months are funded.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Staff shift roster</strong> A weekly roster for a cafe or clinic that covers holidays and swaps without group chat chaos.</div>
+      </li>
+      <li class="idea">
         <span class="num">70</span>
-        <div class="idea-body"><strong>Break-even sheet for a new food truck</strong> Fixed costs, cost per plate and how many plates a day make it worth opening.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Price list redesign</strong> A clean printable price list for a print shop, workshop or laundry.</div>
+      </li>
+      <li class="idea">
         <span class="num">71</span>
-        <div class="idea-body"><strong>Contract summary in plain language</strong> The key terms of a supplier contract on one page, before anyone signs.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Customer survey and short report</strong> Ten questions to a shop's customers, summarised into five decisions.</div>
+      </li>
+      <li class="idea">
         <span class="num">72</span>
-        <div class="idea-body"><strong>Warranty terms page</strong> A repair shop's warranty written clearly enough to end the argument at the counter.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Onboarding checklist for a new hire</strong> What to hand over on day one, so a small clinic or office stops improvising.</div>
+      </li>
+      <li class="idea">
         <span class="num">73</span>
-        <div class="idea-body"><strong>Returns policy that reduces disputes</strong> A short policy with photos and time limits that both sides can point to.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Expense tracker for a home business</strong> Categories, receipts and a monthly total that matches what actually left the account.</div>
+      </li>
+      <li class="idea">
         <span class="num">74</span>
-        <div class="idea-body"><strong>Review request sequence</strong> Three messages after a service that ask for an honest review without begging.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Cash flow forecast for a seasonal business</strong> Twelve months of expected money in and out, so the quiet months are funded.</div>
+      </li>
+      <li class="idea">
         <span class="num">75</span>
-        <div class="idea-body"><strong>Referral card and tracking sheet</strong> A printed card plus a sheet that shows which customer brought which new one.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Break-even sheet for a new food truck</strong> Fixed costs, cost per plate and how many plates a day make it worth opening.</div>
+      </li>
+      <li class="idea">
         <span class="num">76</span>
-        <div class="idea-body"><strong>Seasonal promotion calendar</strong> A year of promotions planned in advance, so each one is prepared instead of improvised.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Warranty terms page</strong> A repair shop's warranty written clearly enough to end the argument at the counter.</div>
+      </li>
+      <li class="idea">
         <span class="num">77</span>
-        <div class="idea-body"><strong>Inventory count sheet</strong> A count sheet for a pharmacy or store that reconciles the shelf with the system.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Review request sequence</strong> Three messages after a service that ask for an honest review without begging.</div>
+      </li>
+      <li class="idea">
         <span class="num">78</span>
-        <div class="idea-body"><strong>Cleaning schedule for an office</strong> Who cleans what, how often, and how it gets checked.</div>
-      </li><li class="idea">
+        <div class="idea-body"><strong>Referral card and tracking sheet</strong> A printed card plus a sheet that shows which customer brought which new one.</div>
+      </li>
+      <li class="idea">
         <span class="num">79</span>
         <div class="idea-body"><strong>Safety checklist for a workshop</strong> A daily check for the risks that actually cause accidents in a small workshop.</div>
-      </li><li class="idea">
+      </li>
+      <li class="idea">
         <span class="num">80</span>
         <div class="idea-body"><strong>Training handout for new staff</strong> The ten things a new employee must know, on one printed page.</div>
       </li>
